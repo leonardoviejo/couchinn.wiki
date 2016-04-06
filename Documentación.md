@@ -1,7 +1,8 @@
 ## **Entrega 1**
-* Entrevista 1 - Versión 1.0
-* Entrevista 2 - Versión 1.0
-* Cuestionario 1 - Versión 1.0
+* [Entrevista 1 - Versión 1.0](https://github.com/leonardoviejo/couchinn/blob/master/documentacion/Entrega_1/Entrevista_1.pdf)
+* [Entrevista 2 - Versión 1.0](https://github.com/leonardoviejo/couchinn/blob/master/documentacion/Entrega_1/Entrevista_2.pdf)
+* [Entrevista 3 - Versión 1.0](https://github.com/leonardoviejo/couchinn/blob/master/documentacion/Entrega_1/Entrevista_3.pdf)
+* [Cuestionario 1 - Versión 1.0](https://github.com/leonardoviejo/couchinn/blob/master/documentacion/Entrega_1/Cuestionario.pdf)
 * SRS - Versión 1.0
 
 ## **Entrega 2**
