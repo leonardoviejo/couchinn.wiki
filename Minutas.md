@@ -1,0 +1,46 @@
+# Descripción del segmento
+
+***
+
+En esta página se irán recopilando las minutas de las reuniones que se mantengan con el cliente, además de un registro de actividades y del proceso de desarrollo.
+
+
+***
+
+## Jueves 17/3/16 Entrevista con Emanuel. 18Hs. Facultad de Informática UNLP.
+En este primer encuentro con el cliente se recavaron datos acerca del sistema que el cliente desea. Se obtuvieron ademas algunos requisitos de los usuarios del nuevo sistema.
+El objetivo del sistema es brindar una plataforma que posibilite a la gente ofrecer un espacio de su hogar para alojar a visitantes que busquen convivir con nativos del lugar.
+Los usuarios que se registren en el sitio van a poder ser tanto propietarios como inquilinos ademas van a acceder a una modalidad premium (mediante un pago), que les permite colocar una foto de su propiedad para el catalogo.
+Se conoció ademas que los datos de registro solicitados serán: nombre, apellido, fecha de nacimiento, teléfono, correo (username) y clave.
+De los usuarios no registrados se sabe que pueden: ver la página, utilizar el buscador y ver tanto la lista de resultados como los detalles del propietario. Lo único que NO puede hacer es aplicar solicitud de alojamiento.
+
+
+***
+
+## Jueves 31/3/16 Entrevista con Emanuel. 18Hs. Facultad de Informática UNLP.
+Se supo que el sistema actual es mantenido por un conocido de los dueños y que ellos no tienen conocimiento de sistemas. Por lo cual se va a requerir una interfaz de administración amigable y de fácil de usar, ya que los dueños van hacerse cargo de la administración del nuevo sistema.
+Dada la naturaleza del requerimiento del cliente, el sistema va a permitir que pueda ser administrado desde cualquier lugar, sin depender de un solo lugar físico.
+Los alojamientos son voluntarios. Solo al momento de obtener el tipo de usuario Premium se requiere un pago por tarjeta de crédito.
+En el sitio se van a identificar cuatros tipos de usuarios (visitante o no registrado, registrado, registrado Premium y administrador). Los usuarios registrados (común o Premium) pueden ser al mismo tiempo viajero/propietario.
+Los usuarios deben tener la posibilidad de ver una lista con las solicitudes de couch y su estado.
+El administrador puede modificar los tipos de couch.
+Las cuentas de usuario pueden ser eliminadas por el administrador.
+Los administradores deben poder hacer a un usuario administrador y también poder sacarlo de administrador.
+Se conocieron los datos de una publicación de alojamiento: Ciudad, Título, Descripción, Fotos, Capacidad y Tipo.
+El nuevo sitio WEB debe respetar el logo y los colores del blog actual.
+El blog actual maneja de 144 a 150 conexiones diarias. Los usuarios del blog actual deberán registrarse en el nuevo sistema.
+
+
+***
+
+## Viernes 1/4/16 Videoconferencia con Emanuel. 18Hs. Facultad de Informática UNLP.
+Se requiere que el sistema pueda generar para el
+administrador un listado de usuarios existentes. Que los administradores puedan ver el
+historial de todas las reservas hechas y los usuarios solamente su propia lista de
+reservas. Es necesario un sistema de seguridad para las conexiones cliente/servidor.
+La velocidad de respuesta del sitio debe ser óptima para brindar una buena experiencia
+de uso. El sistema debe poder generar copias de seguridad a diario para evitar pérdidas
+de datos ante situaciones adversas. El sistema debe ser estable y evitar todo tipo de
+situaciones que generen problemas de conexión con los usuarios. El sistema deberá
+poder agregar nuevas funcionalidades en el futuro. El tiempo de finalización del
+proyecto debe estar estipulado en no más de 3 meses.
