@@ -44,3 +44,9 @@ de datos ante situaciones adversas. El sistema debe ser estable y evitar todo ti
 situaciones que generen problemas de conexión con los usuarios. El sistema deberá
 poder agregar nuevas funcionalidades en el futuro. El tiempo de finalización del
 proyecto debe estar estipulado en no más de 3 meses.
+
+***
+
+## Martes 12/4/16 Encuentro grupal.
+Se corrigió el documento Std 830 - SRS V1.0 y se generó una nueva versión del mismo: Std 830 - SRS V1.1.
+Se empezó a construir el modelo conceptual de la base de datos que tendrá el sistema y además comenzamos con la identificación de algunas historias de usuario .
