@@ -8,5 +8,6 @@
 
 ## **Entrega 2**
 * [Diseño de Datos - Versión 1.0](https://github.com/leonardoviejo/couchinn/blob/master/documentacion/Entrega_2/Dise%C3%B1o_de_datos_V1.0.pdf)
+
 ## **Entrega 3**
 ## **Entrega 4**
