@@ -50,3 +50,20 @@ proyecto debe estar estipulado en no más de 3 meses.
 ## Martes 12/4/16 Encuentro grupal.
 Se corrigió el documento Std 830 - SRS V1.0 y se generó una nueva versión del mismo: Std 830 - SRS V1.1.
 Se empezó a construir el modelo conceptual de la base de datos que tendrá el sistema y además comenzamos con la identificación de algunas historias de usuario .
+
+***
+
+## Martes 19/4/16 Encuentro grupal.
+En esta ocasión se escribieron todas las historias de usuario identificadas hasta el momento. Posteriormente fueron subidas, con su correspondiente descripción y criterios de aceptación, a Pivotal Tracker para que estén disponibles al momento de la planificación de los sprints.
+
+***
+
+## Jueves 28/4/16 Encuentro grupal.
+Comenzamos con la confección del documento PGP (Plan de Gestión de Proyecto) V1.0. El armado del documento consistió en nombrar y describir las metodologías de desarrollo a utilizar, como así también nos encargamos de hacer un analisís y revisión de los costos del proyecto, para elaborar un presupuesto del mismo.
+
+***
+
+## Martes 03/5/16 Encuentro grupal.
+Se corrigieron y se agregaron más historias de usuario al Pivotal Tracker.
+Finalizamos con la confección del documento PGP V1.0. 
+También se hicieron algunas pruebas relacionadas con la base de datos que utilizará el proyecto (conexión de la página web con la base de datos y transacciones entre la base de datos y la página web).
