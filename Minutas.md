@@ -67,3 +67,20 @@ Comenzamos con la confección del documento PGP (Plan de Gestión de Proyecto) V
 Se corrigieron y se agregaron más historias de usuario al Pivotal Tracker.
 Finalizamos con la confección del documento PGP V1.0. 
 También se hicieron algunas pruebas relacionadas con la base de datos que utilizará el proyecto (conexión de la página web con la base de datos y transacciones entre la base de datos y la página web).
+
+***
+
+## Martes 10/5/16 Encuentro grupal.
+Se confeccionó la tabla de riesgos y se elaboraron algunos de los items del documento diseño de interfaz.
+
+***
+
+## Lunes 16/5/16 Encuentro grupal.
+Se terminó de definir la tabla y se distribuyeron los riesgos a cada integrante para desarrollar.
+Se terminó de completar el documento diseño de interfaz.
+
+***
+
+## Miércoles 18/5/16 Encuentro mediante videoconferencia.
+Se unificaron en el documento riesgos los tratamientos de cada uno de los riesgos anteriormente distribuidos.
+Se verificó que todos los documentos se encuentren en orden para entregar. 
