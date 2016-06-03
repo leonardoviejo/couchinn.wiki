@@ -6,6 +6,10 @@ Sitio web de intercambio de hospitalidad <br>
 * Wout Heijnen
 * [Miguel Ángel Macagno](https://github.com/m89g)
 
+***
+
+Scrum Masters:
+Primer Sprint: Miguel Macagno
 
 ***
 
