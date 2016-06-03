@@ -9,7 +9,7 @@ Sitio web de intercambio de hospitalidad <br>
 ***
 
 ###**Scrum Masters:**
-* Primer Sprint: Miguel Macagno
+* Primer Sprint: Miguel Ángel Macagno
 
 ***
 
