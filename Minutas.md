@@ -84,3 +84,34 @@ Se terminó de completar el documento diseño de interfaz.
 ## Miércoles 18/5/16 Encuentro mediante videoconferencia.
 Se unificaron en el documento riesgos los tratamientos de cada uno de los riesgos anteriormente distribuidos.
 Se verificó que todos los documentos se encuentren en orden para entregar. 
+
+***
+
+## Jueves 19/5/16 Nuevo encuentro con el cliente y firma de documentos - Comienzo del primer SPRINT.
+A partir de este momento comienza el sprint hacia la primer demo.
+Ya se encuentra lista la lista de funcionalidades a realizar.
+Miguel Macagno es seleccionado como Scrum Master para este Sprint.
+
+***
+
+## Lunes 23/5/16 Comienzo del desarrollo.
+Cada uno de los desarrolladores toma historias de usuario del pivotal tracker para desarrollar.
+
+***
+
+## Viernes 27/5/16 Resumen de semana.
+Durante la semana de han desarrollado la mitad de las historias de usuario.
+Hemos tenido que agregar una nueva historia a este sprint debido a que tenia dependencia con una historia solicitada
+por el cliente.
+
+***
+
+## Miércoles 1/6/16 Fin de desarrollo.
+Se han terminado de desarrollar las historias solicitadas por el cliente para el primer sprint.
+Comienza la etapa de testeo de las funcionalidades y solución de errores.
+
+***
+
+## Jueves 2/6/16 Algunos cambios menores en el código.
+Hemos actualizado el código para que sea mas funcional al requerimiento del cliente.
+
