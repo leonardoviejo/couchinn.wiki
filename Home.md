@@ -8,8 +8,8 @@ Sitio web de intercambio de hospitalidad <br>
 
 ***
 
-Scrum Masters:
-Primer Sprint: Miguel Macagno
+###**Scrum Masters:**
+* Primer Sprint: Miguel Macagno
 
 ***
 
