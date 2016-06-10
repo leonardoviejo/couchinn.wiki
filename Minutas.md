@@ -115,3 +115,26 @@ Comienza la etapa de testeo de las funcionalidades y solución de errores.
 ## Jueves 2/6/16 Algunos cambios menores en el código.
 Hemos actualizado el código para que sea mas funcional al requerimiento del cliente.
 
+***
+
+## Sábado 4/6/16 Primera demo del sistema.
+Se han mostrado y probado las funcionalidades establecidas para la primer demo.
+Se rechazaron 2 historias de usuario y serán re-entregadas en la próxima demo.
+
+***
+
+## Lunes 6/6/16 Reunión de equipo de desarrollo para planificación del segundo Sprint - Comienzo del segundo Sprint.
+Nos hemos reunido y votado los puntajes de las historias de usuario para la próxima demo.
+Se comienza con el desarrollo de las historias de usuario del segundo Sprint.
+
+***
+
+## Martes 7/6/16 Primeras funcionalidades del segundo Sprint terminadas.
+Se ha comenzado el desarrollo de las primeras historias de usuario.
+
+***
+
+## Jueves 9/6/16 Reunión con el cliente.
+Nos hemos reunido con el cliente a fin de aclarar algunas dudas surgidas durante el desarrollo del sistema.
+Se han aclarado dudas respecto a al sistema de reservas y puntuaciones tanto de couchs como de usuarios.
+También se han establecido ciertas pautas respecto a los títulos de los couchs de un mismo usuario evitando que se agreguen dos couchs de igual titulo para el mismo dueño.
