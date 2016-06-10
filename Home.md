@@ -3,13 +3,14 @@ Sitio web de intercambio de hospitalidad <br>
 
 ### **Integrantes:**
 * [Leonardo Consolini](https://github.com/leonardoviejo)
-* Wout Heijnen
+* [Wout Heijnen](https://github.com/woutheijnen)
 * [Miguel Ángel Macagno](https://github.com/m89g)
 
 ***
 
 ###**Scrum Masters:**
 * Primer Sprint: Miguel Ángel Macagno
+* Segundo Sprint: Leonardo Consolini
 
 ***
 
