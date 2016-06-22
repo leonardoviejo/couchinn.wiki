@@ -138,3 +138,24 @@ Se ha comenzado el desarrollo de las primeras historias de usuario.
 Nos hemos reunido con el cliente a fin de aclarar algunas dudas surgidas durante el desarrollo del sistema.
 Se han aclarado dudas respecto a al sistema de reservas y puntuaciones tanto de couchs como de usuarios.
 También se han establecido ciertas pautas respecto a los títulos de los couchs de un mismo usuario evitando que se agreguen dos couchs de igual titulo para el mismo dueño.
+
+***
+
+## Miércoles 15/6/16 Nuevas funcionalidades del segundo Sprint terminadas.
+Se han terminado las historias referentes a couchs (Búsqueda, creación, modificación y baja).
+Surgen dudas respecto a reservas (estados y cancelaciones)
+
+***
+
+## Jueves 16/6/16 Reunión con el cliente.
+En la reunión planteamos nuestras dudas y se corrigieron aspectos del cuadro de búsqueda
+El cliente nos definió como quiere el sistema de reserva.
+
+***
+
+## Miércoles 22/6/16 Resumen de semana.
+Se han terminado las historias referentes a reservas, calificaciones y comentarios.
+Se han mejorado aspectos visuales.
+Se han preparado casos de prueba para la segunda demostración con el cliente.
+Se ha mejorado la modificación de couch.
+Se modifico el cuadro de búsqueda para cumplir con las especificaciones del cliente.
