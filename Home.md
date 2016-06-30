@@ -11,6 +11,7 @@ Sitio web de intercambio de hospitalidad <br>
 ###**Scrum Masters:**
 * Primer Sprint: Miguel Ángel Macagno
 * Segundo Sprint: Leonardo Consolini
+* Tercer Sprint: Wout Heijnen
 
 ***
 
