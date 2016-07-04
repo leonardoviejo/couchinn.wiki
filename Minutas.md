@@ -120,6 +120,8 @@ Hemos actualizado el código para que sea mas funcional al requerimiento del cli
 ## Sábado 4/6/16 Primera demo del sistema.
 Se han mostrado y probado las funcionalidades establecidas para la primer demo.
 Se rechazaron 2 historias de usuario y serán re-entregadas en la próxima demo.
+La primer historia rechazada refiere a la eliminación de cuentas del sistema, en la cual se debe comprobar en el caso de que la cuenta sea administrador que no sea la ultima cuenta de esa clase, o el sistema quedaría sin administradores.
+La segunda historia rechazada es en cuanto a las cuentas "premium" las cuales deben informar el estado "premium" al usuario una vez que éste ha abonado la membresía.
 
 ***
 
@@ -159,3 +161,39 @@ Se han mejorado aspectos visuales.
 Se han preparado casos de prueba para la segunda demostración con el cliente.
 Se ha mejorado la modificación de couch.
 Se modifico el cuadro de búsqueda para cumplir con las especificaciones del cliente.
+
+***
+
+## Viernes 24/6/16 Segunda demo del sistema.
+Se han mostrado y probado las funcionalidades establecidas para la segunda demo.
+Se rechazo una historias de usuario referida a las reservas que ya fueron concretadas, ahora se debe mostrar que la reserva que fue aceptada y que cuando pasó su tiempo se mostrara con un nuevo estado "finalizada" e indicada correctamente al usuario y será re-entregada en la próxima demo.
+
+***
+
+## Martes 28/6/16 Corrección de la historia rechazada para la segunda demo y nuevas funcionalidades.
+Se ha corregido la historia, generando un nuevo estado de las reservas "finalizada" y mostrando ahora correctamente dicho estado en el menú de reservas.
+Se han terminado nuevas funcionalidades respecto a eliminación de comentarios por parte del administrador.
+
+***
+
+## Miércoles 29/6/16 Organización y Planificación del Tercer Sprint.
+Nos hemos juntado para planificar el orden e importancia de las historias a desarrollar en el tercer sprint y que serán mostradas al cliente el día de mañana.
+
+***
+
+## Jueves 30/6/16 Reunión con el cliente.
+Nos hemos juntado con el cliente para mostrar el orden de las historias a desarrollar para el tercer sprint.
+También el cliente nos informó nuevos requerimientos.
+
+***
+
+## Sábado 2/7/16 Nuevas funcionalidades.
+Se ha terminado la historia de usuario referida a eliminación de usuarios por parte del Administrador del sistema,
+el cual ahora tiene habilitado un botón "Eliminar" en la lista de usuarios.
+
+***
+
+## Lunes 4/7/16 Nuevas funcionalidades.
+Se termino de desarrollar la historia de usuario "Ver donde me alojé", en la cual el usuario puede consultar, mediante un botón en el menú mis reservas, todos los lugares donde se ha alojado.
+
+***
