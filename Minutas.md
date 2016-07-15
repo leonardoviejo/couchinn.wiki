@@ -198,7 +198,7 @@ Se termino de desarrollar la historia de usuario "Ver donde me alojé", en la cu
 
 ***
 
-## Miercoles 6/7/16 Nuevas funcionalidades.
+## Miércoles 6/7/16 Nuevas funcionalidades.
 Se termino de desarrollar la historia de usuario "Modificar costo de membresía", "Listar Administradores", "Listar Usuarios Premium", "Listar ganancias de cierto periodo", "Convertir usuario en administrador".
 
 ***
@@ -223,8 +223,8 @@ El cliente solicito que los periodos de búsqueda de reservas también contengan
 
 ***
 
-## Viernes 15/7/16 Nuevas funcionalidades.
-Se corrigieron aspectos solicitados por el cliente en la ultima reunion.
+## Viernes 15/7/16 Corrección.
+Se corrigieron aspectos solicitados por el cliente en la ultima reunión.
 
 ***
 
