@@ -197,3 +197,36 @@ el cual ahora tiene habilitado un botón "Eliminar" en la lista de usuarios.
 Se termino de desarrollar la historia de usuario "Ver donde me alojé", en la cual el usuario puede consultar, mediante un botón en el menú mis reservas, todos los lugares donde se ha alojado.
 
 ***
+
+## Miercoles 6/7/16 Nuevas funcionalidades.
+Se termino de desarrollar la historia de usuario "Modificar costo de membresía", "Listar Administradores", "Listar Usuarios Premium", "Listar ganancias de cierto periodo", "Convertir usuario en administrador".
+
+***
+
+## Jueves 7/7/16 Reunión con el cliente.
+El cliente solicito que en el la modificación de costos de membresia premium se muestre un historial con los últimos costos.
+
+***
+
+## Lunes 11/7/16 Nueva funcionalidad.
+Se termino de desarrollar la historia de usuario "Ver estado de mi couch".
+
+***
+
+## Miércoles 13/7/16 Nuevas funcionalidades.
+Se termino de desarrollar la historia de usuario "Usuarios registrados en un periodo", "Reservas aceptadas en un periodo", "Listar todas las reservas".
+
+***
+
+## Jueves 14/7/16 Reunión con el cliente.
+El cliente solicito que los periodos de búsqueda de reservas también contengan reservas que empiezan o finalizan dentro del periodo seleccionado.
+
+***
+
+## Viernes 15/7/16 Nuevas funcionalidades.
+Se corrigieron aspectos solicitados por el cliente en la ultima reunion.
+
+***
+
+## Viernes 15/7/16 Tercera demo del sistema.
+Se han mostrado y probado las funcionalidades establecidas para la tercera demo.
