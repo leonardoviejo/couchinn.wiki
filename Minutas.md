@@ -229,4 +229,5 @@ Se corrigieron aspectos solicitados por el cliente en la ultima reunión.
 ***
 
 ## Viernes 15/7/16 Tercera demo del sistema.
-Se han mostrado y probado las funcionalidades establecidas para la tercera demo.
+Se han mostrado y probado las funcionalidades establecidas para la tercera demo y el cliente aceptó todas las historias pendientes.
+El sistema ya se encuentra en funcionamiento.
